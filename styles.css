@@ -685,6 +685,21 @@ a { text-decoration: none; }
 .version-compare .browser-chrome span { width: 6px; height: 6px; }
 .version-compare .phone-frame { width: 104px; border-radius: 14px; border-width: 3px; }
 
+/* A second row of phone shots under the before/after pair,
+   for a product with more than one screen worth showing.
+   .project-media carries the background so the rows read as one panel. */
+.project-media {
+  background: linear-gradient(160deg, var(--panel-2), var(--ink-raise));
+  border-bottom: 1px solid var(--border);
+}
+.project-media .version-compare { background: none; border-bottom: 0; }
+.project-media .version-compare + .version-compare { padding-top: 0; }
+.version-compare.is-pair {
+  grid-template-columns: auto auto;
+  justify-content: center;
+  gap: 2rem;
+}
+
 .process-links {
   display: flex;
   flex-wrap: wrap;

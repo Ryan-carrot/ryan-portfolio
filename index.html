@@ -265,14 +265,16 @@
           </div>
         </article>
 
-        <!-- Pest Crusaders: announcement only. No numbers, claims or screenshots until live and PSI-verified. -->
-        <article class="case-card is-upcoming">
+        <article class="case-card">
           <div class="case-body">
             <div class="case-title-row">
               <h3>Pest Crusaders</h3>
-              <span class="case-status">Coming soon</span>
+              <span class="case-status is-live">Live</span>
             </div>
-            <p>Client of Hexry Development. Site management and local SEO. Preview coming soon.</p>
+            <p>Pest control, Roseburg, Oregon. Took over hosting, security, upkeep and local SEO in November 2026, and moved the site to new hosting and its brand domain. Results follow the first monthly report.</p>
+            <div class="case-footer">
+              <a class="case-link" href="https://pestcrusaders.com" target="_blank" rel="noopener">pestcrusaders.com ↗</a>
+            </div>
           </div>
         </article>
 
@@ -292,29 +294,49 @@
       <div class="project-grid">
 
         <article class="project-card">
-          <div class="version-compare">
-            <figure>
-              <div class="browser-frame">
-                <div class="browser-chrome"><span></span><span></span><span></span></div>
-                <img src="assets/img/projects/pantry-roulette-v1.webp" width="900" height="502" alt="Pantry Roulette v1: ingredient input, vibe selector dropdown set to 'Lazy', and a Spin the Pantry button." loading="lazy" decoding="async">
-              </div>
-              <figcaption class="ring-caption">Before · v1</figcaption>
-            </figure>
-            <span class="ring-arrow" aria-hidden="true">→</span>
-            <figure>
-              <div class="phone-frame">
-                <img src="assets/img/projects/pantry-roulette-v2.webp" width="390" height="844" alt="Pantry Roulette v2 on a phone: the recipe reel stopped on Beef Banh Mi Bowls, with a result card showing ingredient match, score, vibe fit, and View recipe, Save and Spin again buttons." loading="lazy" decoding="async">
-              </div>
-              <figcaption class="ring-caption">After · v2</figcaption>
-            </figure>
+          <div class="project-media">
+            <div class="version-compare">
+              <figure>
+                <div class="browser-frame">
+                  <div class="browser-chrome"><span></span><span></span><span></span></div>
+                  <img src="assets/img/projects/pantry-roulette-v1.webp" width="900" height="502" alt="Pantry Roulette v1: ingredient input, vibe selector dropdown set to 'Lazy', and a Spin the Pantry button." loading="lazy" decoding="async">
+                </div>
+                <figcaption class="ring-caption">Before · v1</figcaption>
+              </figure>
+              <span class="ring-arrow" aria-hidden="true">→</span>
+              <figure>
+                <div class="phone-frame">
+                  <img src="assets/img/projects/pantry-roulette-v2-2.webp" width="390" height="844" alt="Pantry Roulette v2.2 on a phone: centered roulette-wheel logo and wordmark, a link to Leftover Roulette, the ingredients field, the vibe dial set to Comfort, and a gold Spin button." loading="lazy" decoding="async">
+                </div>
+                <figcaption class="ring-caption">After · v2.2</figcaption>
+              </figure>
+            </div>
+            <div class="version-compare is-pair">
+              <figure>
+                <div class="phone-frame">
+                  <img src="assets/img/projects/leftover-roulette-pots.webp" width="390" height="844" alt="Leftover Roulette on a phone: four face-down pots under the heading &quot;Four pots. No peeking.&quot; Each one says Lift the lid." loading="lazy" decoding="async">
+                </div>
+                <figcaption class="ring-caption">Leftovers · dealt</figcaption>
+              </figure>
+              <figure>
+                <div class="phone-frame">
+                  <img src="assets/img/projects/leftover-roulette-recipe.webp" width="390" height="844" alt="Leftover Roulette on a phone: Pot 1 lifted in Remix mode, its recipe sheet open on Warm Wraps with Rotisserie Chicken and Black Beans, with a tickable ingredient list." loading="lazy" decoding="async">
+                </div>
+                <figcaption class="ring-caption">Pot 1 · lifted</figcaption>
+              </figure>
+            </div>
           </div>
           <div class="project-body">
             <div class="project-title-row">
               <h3>Pantry Roulette</h3>
-              <span class="project-tag live">v2.0.1 · Live</span>
+              <span class="project-tag live">v2.2.0 · Live</span>
             </div>
-            <p>A free recipe picker. Type what's in your pantry, set a vibe on the dial, and a reel spins and lands on a real recipe that fits both. The recipe opens in a sheet built for cooking from a phone. No account, no ads, and your data stays on your device.</p>
-            <p>v1 was my first shipped product, hand-coded in vanilla JavaScript. v2 is a full redesign and rebuild in strict TypeScript. I wrote the brief and the spec, chose between three design directions, and directed AI agents through a phased build, with tests at every phase and manual QA on a real phone between passes. The result: 212 hermetic tests, all 24 v1 bugs resolved and mapped to their fixes, about 29 kB of JavaScript, WCAG AA contrast measured, and full keyboard and reduced-motion support.</p>
+            <p>Two games on one site. In Pantry Roulette you type what's in your pantry, set a vibe on the dial, and a reel lands on a real recipe that fits both. In Leftover Roulette you type what's left in the fridge and deal it out under pot lids: everyone lifts one, or you remix it all into new meals. Free, no account, no ads, no backend. What you type stays in your browser. We count that a game was played, never what was in it.</p>
+            <p>v1 was my first shipped product, hand-coded in vanilla JavaScript. v2 is a full redesign and rebuild in strict TypeScript. I wrote the brief and the spec, chose between three design directions, and directed AI agents through a phased build, with tests at every phase and manual QA on a real phone between passes. It now runs 537 hermetic tests, with all 24 v1 bugs resolved and mapped to their fixes. The main page ships about 32 kB of JavaScript (12 kB gzipped). Leftover Roulette's code is separate, about 63 kB (20 kB gzipped), and loads only on its own page. The main page has WCAG AA contrast measured, plus full keyboard and reduced-motion support.</p>
+            <div class="case-field">
+              <span class="case-field-label">What the review caught</span>
+              <p>A different AI tool built a Leftover Roulette prototype that looked finished. Its recipe logic went through 4,800 simulated deals, which found real defects: gravy on a strawberry yogurt bowl, crab described as prawns, a pot count that silently dropped from 5 to 3. It was ported to strict TypeScript with tests first, and every defect became a named regression test. A sweep test plays 2,500 deals on every run. It shipped the same day with 231 new tests. No AI runs in the product.</p>
+            </div>
             <div class="case-field">
               <span class="case-field-label">Role</span>
               <p>Product owner and directing engineer: wrote the brief and spec, directed the build, ran QA, shipped.</p>
@@ -324,7 +346,7 @@
               <span class="stack-chip">Vite</span>
               <span class="stack-chip">Vitest</span>
               <span class="stack-chip">No UI framework</span>
-              <span class="stack-chip">WCAG AA</span>
+              <span class="stack-chip">No backend</span>
             </div>
             <div class="case-field">
               <span class="case-field-label">The process, in the repo</span>
@@ -332,12 +354,14 @@
                 <li><a href="https://github.com/Ryan-carrot/pantry-roulette/tree/main/design" target="_blank" rel="noopener">Brief, mockups &amp; design system</a></li>
                 <li><a href="https://github.com/Ryan-carrot/pantry-roulette/blob/main/docs/MANUAL_TEST.md" target="_blank" rel="noopener">Manual test rounds</a></li>
                 <li><a href="https://github.com/Ryan-carrot/pantry-roulette/blob/main/docs/DECISIONS.md" target="_blank" rel="noopener">Decision log</a></li>
+                <li><a href="https://github.com/Ryan-carrot/pantry-roulette/blob/main/docs/LEFTOVERS.md" target="_blank" rel="noopener">Leftover Roulette model</a></li>
                 <li><a href="https://github.com/Ryan-carrot/pantry-roulette/blob/main/BUGS_RESOLVED.md" target="_blank" rel="noopener">Bugs resolved</a></li>
                 <li><a href="https://github.com/Ryan-carrot/pantry-roulette/blob/main/CHANGELOG.md" target="_blank" rel="noopener">Changelog</a></li>
               </ul>
             </div>
             <div class="project-links">
               <a class="case-link" href="https://pantryroulette.com" target="_blank" rel="noopener">pantryroulette.com ↗</a>
+              <a class="case-link" href="https://pantryroulette.com/leftovers.html" target="_blank" rel="noopener">Leftover Roulette ↗</a>
               <a class="case-link" href="https://github.com/Ryan-carrot/pantry-roulette" target="_blank" rel="noopener">Repo on GitHub ↗</a>
             </div>
             <p class="note">Ryan Christian @ Hexry Development</p>

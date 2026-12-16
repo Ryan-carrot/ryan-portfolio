@@ -81,6 +81,12 @@ card at the end of the case studies, with a name, one line and a
 "Coming soon" tag. No numbers, no screenshot, no claims. It gets
 replaced by a real case study once the site is live and PSI-verified.
 
+**Pantry Roulette shows two games:** Leftover Roulette shipped on the
+same site, so the card has a second row of phone shots under the
+before/after pair. Both rows share one background panel. The WCAG AA
+claim stays scoped to the main page because the leftovers page's colors
+haven't been measured.
+
 **The AI disclosure lives in About, once:** It covers the whole site,
 so it isn't repeated on each card.
 
