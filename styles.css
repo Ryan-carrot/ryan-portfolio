@@ -571,14 +571,6 @@ a { text-decoration: none; }
   font-style: normal;
 }
 
-/* Announcement card: a client with no case study yet.
-   Dashed border marks it as pending, like the pending ring. */
-.case-card.is-upcoming {
-  border-style: dashed;
-  border-color: var(--border-strong);
-  background: transparent;
-}
-
 @media (min-width: 700px) {
   .case-media { padding: 2rem 2rem 0; }
   .phone-frame { width: 170px; }

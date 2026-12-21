@@ -71,21 +71,14 @@ client.
 ## Content decisions
 
 **Pantry Roulette shows v1 next to v2:** The v1 screenshot stays as the
-"before" and a v2 result screen, captured at phone width from the live
-site, is the "after." They use the same frames and Before → After
+"before" and the current main page, captured at phone width from the
+live site, is the "after." They use the same frames and Before → After
 captions as the score rings, so the redesign reads as one more
 before-and-after instead of a new visual idea.
 
-**Clients without a case study get an announcement card:** A dashed
-card at the end of the case studies, with a name, one line and a
-"Coming soon" tag. No numbers, no screenshot, no claims. It gets
-replaced by a real case study once the site is live and PSI-verified.
-
 **Pantry Roulette shows two games:** Leftover Roulette shipped on the
 same site, so the card has a second row of phone shots under the
-before/after pair. Both rows share one background panel. The WCAG AA
-claim stays scoped to the main page because the leftovers page's colors
-haven't been measured.
+before/after pair. Both rows share one background panel.
 
 **The AI disclosure lives in About, once:** It covers the whole site,
 so it isn't repeated on each card.
@@ -100,6 +93,5 @@ Vercel, on push to `main`.
 
 ## What isn't here
 
-Planning notes, client details, and pricing live in a folder next to
-this one, not in it. Git history is permanent. I learned that the easy
-way, by checking before the first push.
+Git history is permanent. I learned that the easy way, by checking
+before the first push.
